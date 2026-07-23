@@ -27,7 +27,7 @@ spring:
 
 jwt:
   secret: ${JWT_SECRET:mySuperSecretKeyForFinanceApiThatIsLongEnough123456}
-  expiration-ms: 86400000   # 24 soat
+  expiration-ms: 7200000   # 2 soat
 
 logging:
   level:
